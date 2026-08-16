@@ -1,0 +1,6 @@
+[data]
+
+caption="“Coiny stop! Your insane! Just stop!”"
+image="fry.png"
+dub_timestamps=[16.777]
+dub_characters=["Fries"]

@@ -1,0 +1,6 @@
+[data]
+
+caption="“*Gasp* One. AEEAEEEA! ”"
+image="coin.png"
+dub_timestamps=[10.650]
+dub_characters=["Coiny"]

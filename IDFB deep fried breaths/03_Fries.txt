@@ -1,0 +1,6 @@
+[data]
+
+caption="“C- Coiny just stop!”"
+image="fry.png"
+dub_timestamps=[13.776]
+dub_characters=["Fries"]

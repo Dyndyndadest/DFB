@@ -1,0 +1,6 @@
+[data]
+
+caption="“I'm not participating”"
+image="fry.png"
+dub_timestamps=[9.345]
+dub_characters=["Fries"]

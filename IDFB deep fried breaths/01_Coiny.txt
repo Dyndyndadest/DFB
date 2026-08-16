@@ -1,0 +1,6 @@
+[data]
+
+caption="“Hey Fries. I bought some boiling frying oil so we can finally do some deep fried breaths.”"
+image="coin.png"
+dub_timestamps=[0.00]
+dub_characters=["Coiny"]

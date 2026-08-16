@@ -1,0 +1,6 @@
+[data]
+
+caption="“Okay so we breathe and then we deep fry it. Ready?”"
+image="coin.png"
+dub_timestamps=[7.040]
+dub_characters=["Coiny"]
